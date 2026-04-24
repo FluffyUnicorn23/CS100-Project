@@ -1,0 +1,15 @@
+# CMake build files
+build/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# GoogleTest downloads
+_deps/
+
+# Mac files
+.DS_Store
+
+# VSCode settings
+.vscode/
